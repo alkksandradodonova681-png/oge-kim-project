@@ -198,11 +198,11 @@ class MainWindow(QMainWindow):
         self.ui.pushButton_2.clicked.connect(self.on_button_click) 
         self.ui.pushButton.clicked.connect(self.open_db_window)    
 
-        self.db_window = None 
+        self.db_window = None
 
     def on_button_click(self):
-        if self.ui.radioButton_4.isChecked(): 
-            subject = "MATH-OGE" 
+        if self.ui.radioButton_4.isChecked():
+            subject = "MATH-OGE"
             db_path = "math_data.json"
         elif self.ui.radioButton_5.isChecked():
             subject = "PHYS-OGE"
@@ -211,26 +211,32 @@ class MainWindow(QMainWindow):
             QMessageBox.warning(self, "Внимание", "Пожалуйста, выберите предмет и сложность!")
             return
 
-        count = self.ui.spinBox_2.value() 
+        count = self.ui.spinBox_2.value()
+        amount = self.ui.spinBox.value() if hasattr(self.ui, "spinBox") else 1
 
-        result_text = f"Предмет: {subject}\nКол-во: {count}"
+        result_text = f"Предмет: {subject}\nСумма сложностей: {count}\nВариантов: {amount}"
         self.ui.textBrowser_4.setText(result_text)
 
         db = DB(db_path)
         try:
             db.load()
-            
+
             if not os.path.exists("Assets"):
                 os.makedirs("Assets")
             if not os.path.exists("Variants"):
                 os.makedirs("Variants")
 
             gen = Generator(subject, count, db)
-            
-            QMessageBox.information(self, "Генерация", "Начинаем генерацию варианта... Это может занять время.")
-            path = gen.render()
-            
-            QMessageBox.information(self, "Успех", f"Вариант успешно сохранен:\n{path}")
+
+            QMessageBox.information(self, "Генерация", "Начинаем генерацию... Это может занять время.")
+            paths = gen.get_variants(amount)
+
+            if not paths:
+                QMessageBox.critical(self, "Ошибка",
+                                     "Не удалось сгенерировать ни одного варианта. Возможно, в базе не хватает заданий нужной сложности.")
+                return
+
+            QMessageBox.information(self, "Успех", f"Создано вариантов: {len(paths)} из {amount}\n" + "\n".join(paths))
 
         except LevelSumError:
             QMessageBox.critical(self, "Ошибка суммы уровней", "Сумма уровней не соответствует выбранному предмету!")
