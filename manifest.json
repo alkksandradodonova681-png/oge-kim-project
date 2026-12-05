@@ -1,0 +1,704 @@
+{
+  "format_version": 1,
+  "package_id": "oge-kim-demo-day",
+  "status": "verified_local_demo",
+  "source_commit": "3838f377fe90b869445fcc8b9d1361b7980adbaf",
+  "files": {
+    "druzhba_project/Assets/math_answers_header.png": {
+      "bytes": 4238,
+      "sha256": "cd6bd67161a0789e5cff5ac9282e36c80194139e923967c3534d97dd6bc664c3"
+    },
+    "druzhba_project/Assets/math_blank.png": {
+      "bytes": 3157,
+      "sha256": "8d36badeae4ba7589f7cc51315ae979a10370475b5d551f5dc3354c514c165f2"
+    },
+    "druzhba_project/Assets/math_cover.png": {
+      "bytes": 27716,
+      "sha256": "55f3b68d832c987e931b99bc1079dd725032c02df08414e20837590c8705ca02"
+    },
+    "druzhba_project/Assets/math_instructions.png": {
+      "bytes": 95417,
+      "sha256": "024261ea8f35e2fbe905ea38b091d7fe974adc6441ed9845af4c0d4dcc9e6ab2"
+    },
+    "druzhba_project/Assets/math_part1.png": {
+      "bytes": 32391,
+      "sha256": "a6d9659699be0771bd07102851dda47715e546f554dd4206b0e3ce9ade186900"
+    },
+    "druzhba_project/Assets/math_part2.png": {
+      "bytes": 14488,
+      "sha256": "8ca72eafe25b490a61facbc18d3b272cd6b564609b5c5ad23c970f75802d49f8"
+    },
+    "druzhba_project/Assets/math_ref_alg.png": {
+      "bytes": 82239,
+      "sha256": "f75a9ecd63daf3010ded971827d796e0c01ea7bfbdd6a9b1d8ff70fae86db7e9"
+    },
+    "druzhba_project/Assets/math_ref_geo.png": {
+      "bytes": 93670,
+      "sha256": "dfcdfb1813028fca80b0477e8a0745fdcc3e9785671bc0033c3b3d29c3494499"
+    },
+    "druzhba_project/Assets/math_ref_pow.png": {
+      "bytes": 101755,
+      "sha256": "8f99b844c84d7e4c6b771c98b504233fcfaf1eafc0da7b2dd8a1a59d55681cf3"
+    },
+    "druzhba_project/Assets/math_ref_sq.png": {
+      "bytes": 83507,
+      "sha256": "f4f5098971105d05535ad1893d09c55cf47daf9709c9c60568ddd79af4b6a894"
+    },
+    "druzhba_project/Assets/phys_answers_header.png": {
+      "bytes": 4030,
+      "sha256": "60e3a9e58d04434c4e46acc719d4525d4f6185dbc4e367869d7af207ac3ee1bf"
+    },
+    "druzhba_project/Assets/phys_blank.png": {
+      "bytes": 2913,
+      "sha256": "43cdd6c0ff5290e3364773e7c688ce316b62f7190865fb0826508cd33056b03d"
+    },
+    "druzhba_project/Assets/phys_cover.png": {
+      "bytes": 27344,
+      "sha256": "93a7b17b77a1886f937a191a7aef590e5979def9e2c779e07cecda24fd99ebe0"
+    },
+    "druzhba_project/Assets/phys_instructions.png": {
+      "bytes": 77410,
+      "sha256": "539d1d804ffc3b33a5fadb69bfa9827d16185f09fed98b43e3af66d5ba23e0da"
+    },
+    "druzhba_project/Assets/phys_part1.png": {
+      "bytes": 44574,
+      "sha256": "7bf97e1845765109034018deaade9633dafab56482e37beeb8a245153b9c9696"
+    },
+    "druzhba_project/Assets/phys_part2.png": {
+      "bytes": 11298,
+      "sha256": "8f6f8862c6ee8db595b56d1dcf7f570e99803161ddad9637f9c1bcacec29d240"
+    },
+    "druzhba_project/Assets/phys_ref_table1.png": {
+      "bytes": 113624,
+      "sha256": "e265b53d9e79a789af0f57fe917152e31f1eb4bd6c39f18583c15113bdb04bca"
+    },
+    "druzhba_project/Assets/phys_ref_table2.png": {
+      "bytes": 81333,
+      "sha256": "033d57a267a01a4092c42dad65c6f60ccbb4c5fbc1ec10ac7f9402e5e7f1a981"
+    },
+    "druzhba_project/DataBase.py": {
+      "bytes": 5083,
+      "sha256": "77cabfbc01ec936401899e7601e1fd6ad36ff4f6cef1444b1c8856c4b922900d"
+    },
+    "druzhba_project/dbpage.ui": {
+      "bytes": 20773,
+      "sha256": "78430908cf4019b8106dfade9dd9b82047ec290268cd3107580bd05a8f24304b"
+    },
+    "druzhba_project/Exeptions.py": {
+      "bytes": 41,
+      "sha256": "c42698cb795d26479fa049ba4ca1e98c4f8b359a5fdf7df9fe69af49f70c24c3"
+    },
+    "druzhba_project/Generator.py": {
+      "bytes": 15128,
+      "sha256": "ba783bc36e8832def9dc68328ee4df4707428dcccbfe91a84216ff7261536d19"
+    },
+    "druzhba_project/genpage.ui": {
+      "bytes": 7857,
+      "sha256": "e464a0edc0a6e6ce2b3783fccc373434c348364243a4d9b8368c992240c903d9"
+    },
+    "druzhba_project/main.py": {
+      "bytes": 10598,
+      "sha256": "f77abc814d39686f940b19c9ffb7d2e610817da3d4491dff59fa825d95716863"
+    },
+    "druzhba_project/math_data.json": {
+      "bytes": 11260589,
+      "sha256": "0c8e71af28e67ca4e5c5ff3e67d62876f551ec148240b1fb7873120c8e4d243f"
+    },
+    "druzhba_project/phys_data.json": {
+      "bytes": 11072793,
+      "sha256": "722b76e231c3b3168f4f79a5c25cffce30cbfc1b4940429517a2dbee42faef46"
+    },
+    "druzhba_project/requirements.txt": {
+      "bytes": 3090,
+      "sha256": "dd4bf79ac1c7a0f50ae07b727c812f77d7d7ebbb9c9f3d7b3149a2972479b97c"
+    },
+    "druzhba_project/ui_dbpage.py": {
+      "bytes": 20636,
+      "sha256": "3a66f90abca2d29b29a971b87a9895daef1b3a87ab5d3bcc2c8e1f9657a335cb"
+    },
+    "druzhba_project/ui_genpage.py": {
+      "bytes": 8696,
+      "sha256": "fdf542b9651c0895c1faca281e48f4c8c83dbe78a1036469dbb6aadcb872b99d"
+    },
+    "druzhba_project/Units.py": {
+      "bytes": 342,
+      "sha256": "645f282f39df6901fda82f5c1219f628721ccfbfa0f24046168ab46921e72ff6"
+    },
+    "README.md": {
+      "bytes": 5060,
+      "sha256": "5dfc1c179e897eef5c9134f5a72b08764334c989db310456d321c9b164fc59b6"
+    },
+    "run_generation.py": {
+      "bytes": 5837,
+      "sha256": "60babef6ba0bf8d0e675bc227995c820d0962c0f9dabec86117718fbefb5a669"
+    },
+    "verify_package.py": {
+      "bytes": 4634,
+      "sha256": "5629897aa10105d896a2d27d1b83af59ea019d10faf7066b09a7291c3a21b8b4"
+    },
+    "Данные/math/assets/math_answers_header.png": {
+      "bytes": 4238,
+      "sha256": "cd6bd67161a0789e5cff5ac9282e36c80194139e923967c3534d97dd6bc664c3"
+    },
+    "Данные/math/assets/math_blank.png": {
+      "bytes": 3157,
+      "sha256": "8d36badeae4ba7589f7cc51315ae979a10370475b5d551f5dc3354c514c165f2"
+    },
+    "Данные/math/assets/math_cover.png": {
+      "bytes": 27716,
+      "sha256": "55f3b68d832c987e931b99bc1079dd725032c02df08414e20837590c8705ca02"
+    },
+    "Данные/math/assets/math_instructions.png": {
+      "bytes": 95417,
+      "sha256": "024261ea8f35e2fbe905ea38b091d7fe974adc6441ed9845af4c0d4dcc9e6ab2"
+    },
+    "Данные/math/assets/math_part1.png": {
+      "bytes": 32391,
+      "sha256": "a6d9659699be0771bd07102851dda47715e546f554dd4206b0e3ce9ade186900"
+    },
+    "Данные/math/assets/math_part2.png": {
+      "bytes": 14488,
+      "sha256": "8ca72eafe25b490a61facbc18d3b272cd6b564609b5c5ad23c970f75802d49f8"
+    },
+    "Данные/math/assets/math_ref_alg.png": {
+      "bytes": 82239,
+      "sha256": "f75a9ecd63daf3010ded971827d796e0c01ea7bfbdd6a9b1d8ff70fae86db7e9"
+    },
+    "Данные/math/assets/math_ref_geo.png": {
+      "bytes": 93670,
+      "sha256": "dfcdfb1813028fca80b0477e8a0745fdcc3e9785671bc0033c3b3d29c3494499"
+    },
+    "Данные/math/assets/math_ref_pow.png": {
+      "bytes": 101755,
+      "sha256": "8f99b844c84d7e4c6b771c98b504233fcfaf1eafc0da7b2dd8a1a59d55681cf3"
+    },
+    "Данные/math/assets/math_ref_sq.png": {
+      "bytes": 83507,
+      "sha256": "f4f5098971105d05535ad1893d09c55cf47daf9709c9c60568ddd79af4b6a894"
+    },
+    "Данные/math/bank.json": {
+      "bytes": 11260589,
+      "sha256": "0c8e71af28e67ca4e5c5ff3e67d62876f551ec148240b1fb7873120c8e4d243f"
+    },
+    "Данные/math/manifest.json": {
+      "bytes": 9880,
+      "sha256": "14e6f50f4d390da272ce03400f38c9d01bc42fadcd3d083bbf1a163b4888b64c"
+    },
+    "Данные/math/structure.json": {
+      "bytes": 2978,
+      "sha256": "b65b87c5db652212a2e4e5c2410579065bc2ab3150101e653095f99c7459e1d7"
+    },
+    "Данные/math/variants/math_variant_01.docx": {
+      "bytes": 1738132,
+      "sha256": "0cdf1b9be7fa8dc1b9b78e0be2e68ea67dbdd1e21d443f419617d92566a367bb"
+    },
+    "Данные/math/variants/math_variant_02.docx": {
+      "bytes": 1842684,
+      "sha256": "4ea432697718b071413001e6779606292cc9157397b96f7f4951a913496a9f0b"
+    },
+    "Данные/math/variants/math_variant_03.docx": {
+      "bytes": 1933994,
+      "sha256": "b8468dd2e7ecb31fd8251ba262296873b65235ab19570e5bb871000b72f16740"
+    },
+    "Данные/math/variants/math_variant_04.docx": {
+      "bytes": 1266221,
+      "sha256": "429a686ab14892d6eb4144f6afea1b7485f246c1018feffade4a45f8cc8976c8"
+    },
+    "Данные/math/variants/math_variant_05.docx": {
+      "bytes": 1392656,
+      "sha256": "941237208d03322b25c368a0f02d806b9e91e01c2c3e0acb24007b3f8bd179c7"
+    },
+    "Данные/math/variants/math_variant_06.docx": {
+      "bytes": 1396305,
+      "sha256": "11143be5ece5926070c076a6725572d20a98f6dba6f84766f14b1bcc4d91ee59"
+    },
+    "Данные/math/variants/math_variant_07.docx": {
+      "bytes": 1436628,
+      "sha256": "19b48c1d3539f18cb9aeb27d13c6bcdd9fefd90ee91cf21672f802ce19193d6d"
+    },
+    "Данные/math/variants/math_variant_08.docx": {
+      "bytes": 1809788,
+      "sha256": "1af97469ef3e75a1c1b291c1a5e74c353fa58d7deead987d855a3d4a0da1588b"
+    },
+    "Данные/math/variants/math_variant_09.docx": {
+      "bytes": 1914252,
+      "sha256": "cc45d1ee845c34897a38a374578b8de9542587f695a731b630a7d7b61024249c"
+    },
+    "Данные/math/variants/math_variant_10.docx": {
+      "bytes": 1858372,
+      "sha256": "e56985ad2e879a230f96992017584b202283d5b6dae179fe96610b2d9b1e4d26"
+    },
+    "Данные/math/variants/math_variant_11.docx": {
+      "bytes": 1935925,
+      "sha256": "e5b25186550e84206af41977cead40968a82ba7f6c5b20dffc397445f3ab71b6"
+    },
+    "Данные/math/variants/math_variant_12.docx": {
+      "bytes": 1719435,
+      "sha256": "bd0007d6b71898e92819848e9fe9e6865c53470e2fe382576196864ec896fa4d"
+    },
+    "Данные/math/variants/math_variant_13.docx": {
+      "bytes": 1312397,
+      "sha256": "171fca3f56e44b1c87ea4158c787a1d259d861e282de34299f3c40d61535d455"
+    },
+    "Данные/math/variants/math_variant_14.docx": {
+      "bytes": 1913610,
+      "sha256": "4898f8143e674d468f4ac36b1f32b68307de761e275d5ae5b719c7ce7939d6c6"
+    },
+    "Данные/math/variants/math_variant_15.docx": {
+      "bytes": 1892356,
+      "sha256": "1e70e02897f1a46d480354a69ed4aaac95973459d6ff5babeac4928719cd69ef"
+    },
+    "Данные/math/variants/math_variant_16.docx": {
+      "bytes": 1978408,
+      "sha256": "65fee7a39fc6d0e6176d3433a5956f21a7281db34cf9cbe1368c5b4fd306067d"
+    },
+    "Данные/math/variants/math_variant_17.docx": {
+      "bytes": 1849043,
+      "sha256": "3d69fb95bdf63156d102a3fbfb253ce2fd0836c0e3553e5f6c6f39ecd3469d0e"
+    },
+    "Данные/math/variants/math_variant_18.docx": {
+      "bytes": 1802596,
+      "sha256": "ef32c803c3c95938fc08df6bda4abbfea187914111f5edb2b4548cf1590f2b18"
+    },
+    "Данные/math/variants/math_variant_19.docx": {
+      "bytes": 1909746,
+      "sha256": "272c4c04d0ddc71389add5132627d996dc27e4fa0a31403f3fbc629e0c4333a2"
+    },
+    "Данные/math/variants/math_variant_20.docx": {
+      "bytes": 1279907,
+      "sha256": "1ce7acb4d682da7d87e1f952e38e3e42e6aa7717e8f13ef9eef9e4811df56413"
+    },
+    "Данные/math/variants/math_variant_21.docx": {
+      "bytes": 1340658,
+      "sha256": "0f2a6b6d83a105c6f601f6d90ee8865f2e3a5fd4c055bfaf5b7166ee6d89c30a"
+    },
+    "Данные/math/variants/math_variant_22.docx": {
+      "bytes": 1747285,
+      "sha256": "089a087ab4a96a1ee86a7ad9a7417427476fb858a790726dc4213a8f255a0986"
+    },
+    "Данные/math/variants/math_variant_23.docx": {
+      "bytes": 1451290,
+      "sha256": "51b8846fa638a61587d0a903a5900e48886437f45a10661fb78ee880684774f4"
+    },
+    "Данные/math/variants/math_variant_24.docx": {
+      "bytes": 1337647,
+      "sha256": "febb5bdbb30e6d229fd1835307ab7197df58890d677798d42e94ae73e1c9571a"
+    },
+    "Данные/math/variants/math_variant_25.docx": {
+      "bytes": 1853959,
+      "sha256": "1893c14c8c6f5de63afa88dce8ad203011127a4c697a110f979bae2d1c54281d"
+    },
+    "Данные/math/variants/math_variant_26.docx": {
+      "bytes": 1750609,
+      "sha256": "2d76c947b7a000798e7973afb6d7719a9a99e9efe2966087b6586cd477838818"
+    },
+    "Данные/math/variants/math_variant_27.docx": {
+      "bytes": 1881096,
+      "sha256": "97eb1e4a6f126fa6b69d0230d55362b86e6415ae7c5d4bb0731f9d07403e5fc1"
+    },
+    "Данные/math/variants/math_variant_28.docx": {
+      "bytes": 1892422,
+      "sha256": "00c103615e5817b1dbf58399ce472254f452988ff6ae5f5dfc793bb0c5ce1a03"
+    },
+    "Данные/math/variants/math_variant_29.docx": {
+      "bytes": 1389362,
+      "sha256": "5f7e22caa330feaf62d92367be7ed9319f07206205a59413f61e41ceb14641b3"
+    },
+    "Данные/math/variants/math_variant_30.docx": {
+      "bytes": 1875084,
+      "sha256": "6975d06c0744bac243d45070e6f48dc85372d1bb66d0e1e234e60c63914ca341"
+    },
+    "Данные/math/variants/math_variant_31.docx": {
+      "bytes": 1973851,
+      "sha256": "715e9e8c5b94375c49f7662e40a1f0a6f1e6305beecd5b7965434c46373e76bb"
+    },
+    "Данные/math/variants/math_variant_32.docx": {
+      "bytes": 1854781,
+      "sha256": "46744581ed715778503a177a856bcab06896f95b52d13977fc5f969f5cff9162"
+    },
+    "Данные/math/variants/math_variant_33.docx": {
+      "bytes": 1755890,
+      "sha256": "1be0e7af06c313dccc75ee1f338c612d9dc163a997ad047cd001278f24316001"
+    },
+    "Данные/math/variants/math_variant_34.docx": {
+      "bytes": 1943497,
+      "sha256": "71bf8bc19728bd628945682549140d1272a09c8d3a7a917ca8d4f42f823008ad"
+    },
+    "Данные/math/variants/math_variant_35.docx": {
+      "bytes": 1805270,
+      "sha256": "92e2e012b3dae5162b0bc18a9e739b11240dfe40c343dd3fff9186e23d818630"
+    },
+    "Данные/math/variants/math_variant_36.docx": {
+      "bytes": 1445337,
+      "sha256": "58ac198132bb5f6c7859010ec9f67f02221406602f8bd63704b9c6c96a390c05"
+    },
+    "Данные/math/variants/math_variant_37.docx": {
+      "bytes": 1233873,
+      "sha256": "8c025e6085fc578e4081017dec899c605eeb6a3a2d25e14342b17f811a261224"
+    },
+    "Данные/math/variants/math_variant_38.docx": {
+      "bytes": 1243887,
+      "sha256": "16b3bf1a01c0c51bfd6eb134a4d3c1cec9d70020f0641f301505d23635e87e68"
+    },
+    "Данные/math/variants/math_variant_39.docx": {
+      "bytes": 1815176,
+      "sha256": "b957b0809b80b0101144a1501dffb40c6d05c02f716df1aea1fedd3fcfcd9ce1"
+    },
+    "Данные/math/variants/math_variant_40.docx": {
+      "bytes": 1889484,
+      "sha256": "603557c0e96af531a18d32b5030cafc46de1756939cf5fde9708722c09990e5a"
+    },
+    "Данные/math/variants/math_variant_41.docx": {
+      "bytes": 1790261,
+      "sha256": "d52ba4e05fa505fb4bb3286c42a1bb1c9834eec354e8285ab6fef9c25c367798"
+    },
+    "Данные/math/variants/math_variant_42.docx": {
+      "bytes": 1469611,
+      "sha256": "6b07380407770c649270fb11027556d91f69dbbf7ea53eff9495e13018c37b3c"
+    },
+    "Данные/math/variants/math_variant_43.docx": {
+      "bytes": 1841799,
+      "sha256": "b87c0acb03c3702b278feb0fc78e73f54d4914c4b58f30a5892d435fcabd6003"
+    },
+    "Данные/math/variants/math_variant_44.docx": {
+      "bytes": 1823054,
+      "sha256": "d0e83c9f495bcff637d962ecc25c4da05a748317de6506b8f3d4ceded81b727f"
+    },
+    "Данные/math/variants/math_variant_45.docx": {
+      "bytes": 1258712,
+      "sha256": "1d10896d12250cb10dc4a49164e1a2ef4826547240b1c3b08fdbd7c6b8148cc1"
+    },
+    "Данные/math/variants/math_variant_46.docx": {
+      "bytes": 1738699,
+      "sha256": "cd52010da7ff4a2055b0b12c16ad7ec2c9a2d52e0dbf6486d09f21da8b025f37"
+    },
+    "Данные/math/variants/math_variant_47.docx": {
+      "bytes": 1869801,
+      "sha256": "5a32d3bb07463f9e84387c068faa084d8fe232380bf0d7736eaaa24b553ebaea"
+    },
+    "Данные/math/variants/math_variant_48.docx": {
+      "bytes": 1974516,
+      "sha256": "5f7af7c2fcdb74fe8107c0fac002b57303182cd6c23d13e6e8b4b93d046100bb"
+    },
+    "Данные/math/variants/math_variant_49.docx": {
+      "bytes": 1899924,
+      "sha256": "7f7fe9db5ccfebd9bc12e2ee20e7ffaaf3e7d82596400e1bd0592977edeb291d"
+    },
+    "Данные/math/variants/math_variant_50.docx": {
+      "bytes": 1834779,
+      "sha256": "68a9119622bb17e5fa0bf65db3dda68ea71aaa5ad7c9550e82e7d8a2040cb963"
+    },
+    "Данные/math/variants.json": {
+      "bytes": 74781,
+      "sha256": "15ea0639020ab97288438ac7f6338aecec996d92a557868407c9db97b436eb28"
+    },
+    "Данные/phys/assets/phys_answers_header.png": {
+      "bytes": 4030,
+      "sha256": "60e3a9e58d04434c4e46acc719d4525d4f6185dbc4e367869d7af207ac3ee1bf"
+    },
+    "Данные/phys/assets/phys_blank.png": {
+      "bytes": 2913,
+      "sha256": "43cdd6c0ff5290e3364773e7c688ce316b62f7190865fb0826508cd33056b03d"
+    },
+    "Данные/phys/assets/phys_cover.png": {
+      "bytes": 27344,
+      "sha256": "93a7b17b77a1886f937a191a7aef590e5979def9e2c779e07cecda24fd99ebe0"
+    },
+    "Данные/phys/assets/phys_instructions.png": {
+      "bytes": 77410,
+      "sha256": "539d1d804ffc3b33a5fadb69bfa9827d16185f09fed98b43e3af66d5ba23e0da"
+    },
+    "Данные/phys/assets/phys_part1.png": {
+      "bytes": 44574,
+      "sha256": "7bf97e1845765109034018deaade9633dafab56482e37beeb8a245153b9c9696"
+    },
+    "Данные/phys/assets/phys_part2.png": {
+      "bytes": 11298,
+      "sha256": "8f6f8862c6ee8db595b56d1dcf7f570e99803161ddad9637f9c1bcacec29d240"
+    },
+    "Данные/phys/assets/phys_ref_table1.png": {
+      "bytes": 113624,
+      "sha256": "e265b53d9e79a789af0f57fe917152e31f1eb4bd6c39f18583c15113bdb04bca"
+    },
+    "Данные/phys/assets/phys_ref_table2.png": {
+      "bytes": 81333,
+      "sha256": "033d57a267a01a4092c42dad65c6f60ccbb4c5fbc1ec10ac7f9402e5e7f1a981"
+    },
+    "Данные/phys/bank.json": {
+      "bytes": 11072793,
+      "sha256": "722b76e231c3b3168f4f79a5c25cffce30cbfc1b4940429517a2dbee42faef46"
+    },
+    "Данные/phys/manifest.json": {
+      "bytes": 9566,
+      "sha256": "54618ee6dc099e2ef37457c3d0369811d387f94cb7d4cb6402725505278cedf5"
+    },
+    "Данные/phys/structure.json": {
+      "bytes": 2572,
+      "sha256": "8b949350c739b489d4dff1e1c3ad84aa7579f7f5e0b39b51893b6b2217c8eeed"
+    },
+    "Данные/phys/variants/phys_variant_01.docx": {
+      "bytes": 1034997,
+      "sha256": "c20c5c5a204361adcdc625e9c82f718e95a1b05a4ee3141317f0ced4a94a6985"
+    },
+    "Данные/phys/variants/phys_variant_02.docx": {
+      "bytes": 1122282,
+      "sha256": "adca0eeccb5544d5bf3992dfa8cb1be97cd35291ec24a1e7ad872da0ce65d770"
+    },
+    "Данные/phys/variants/phys_variant_03.docx": {
+      "bytes": 1027815,
+      "sha256": "5bf497074b55c92fdd1f62b5f02d17ea90a69a7c86c23657f07f3f83faedb5d6"
+    },
+    "Данные/phys/variants/phys_variant_04.docx": {
+      "bytes": 1154660,
+      "sha256": "5db0d9b381fac1d724d64808788431ec05838416a0a10a3a8d8ac3b880b043fe"
+    },
+    "Данные/phys/variants/phys_variant_05.docx": {
+      "bytes": 978373,
+      "sha256": "06b96e63ea4f80eea115e49c53d5300a0a474fa1c2842480516a7c5bc43c042e"
+    },
+    "Данные/phys/variants/phys_variant_06.docx": {
+      "bytes": 1098979,
+      "sha256": "674639c6d1ebd7c22f8f30042569ee1f2b93c2a3aeb3f767a003d44202dcd459"
+    },
+    "Данные/phys/variants/phys_variant_07.docx": {
+      "bytes": 1014692,
+      "sha256": "8ef6976bfec710dea2393398730d861d76bb70ee8802c44cee5a396ebb9014e6"
+    },
+    "Данные/phys/variants/phys_variant_08.docx": {
+      "bytes": 969179,
+      "sha256": "127ad187f6b726edd50399153efa7aabb5e43112e01358185e636e1a25204742"
+    },
+    "Данные/phys/variants/phys_variant_09.docx": {
+      "bytes": 1004248,
+      "sha256": "6c0bded96c5b875d2503a095fba3cbd8d141f5875802059e9ebcceed5545bb9c"
+    },
+    "Данные/phys/variants/phys_variant_10.docx": {
+      "bytes": 1122892,
+      "sha256": "397af9d782ea28833bd1bcb045e87a8d391da1392a33b671f5f78302346c313d"
+    },
+    "Данные/phys/variants/phys_variant_11.docx": {
+      "bytes": 915433,
+      "sha256": "395dd38931bf356905c7a325d3fd6ca7d782fcf2db58266d1ccc51b58dc32095"
+    },
+    "Данные/phys/variants/phys_variant_12.docx": {
+      "bytes": 877947,
+      "sha256": "78fe55e510cd8becdcc1f43b16ba47c098daaacc56b3e74b56935a1e14278c32"
+    },
+    "Данные/phys/variants/phys_variant_13.docx": {
+      "bytes": 951152,
+      "sha256": "f554139d8101fdd4588a89866e938882430204c1d8f18dd96912c33f275e4c07"
+    },
+    "Данные/phys/variants/phys_variant_14.docx": {
+      "bytes": 1043281,
+      "sha256": "cb3e34d606f642a91d479c6810f3d9fa2a030b6ca18c2f4864701c87e4b0dcff"
+    },
+    "Данные/phys/variants/phys_variant_15.docx": {
+      "bytes": 1057418,
+      "sha256": "a25b91f68795974beb7e4645ae32bb824a746a754d854ce69f92a89eae2f6b0d"
+    },
+    "Данные/phys/variants/phys_variant_16.docx": {
+      "bytes": 813353,
+      "sha256": "6ed9671aec5a4fca2c5878e6c67105cc4d793b83c0e7ab859242e710074dfc3d"
+    },
+    "Данные/phys/variants/phys_variant_17.docx": {
+      "bytes": 980326,
+      "sha256": "e039d423a199f5ee1a6ec8e2244fba2f08dad909cf80e42f75294fbb33cd924d"
+    },
+    "Данные/phys/variants/phys_variant_18.docx": {
+      "bytes": 1114805,
+      "sha256": "0607c2147e85ea8fdbe46cb05c545e7ab48f0911c40fe4ff7985ac82fa518f07"
+    },
+    "Данные/phys/variants/phys_variant_19.docx": {
+      "bytes": 1120603,
+      "sha256": "9a11f0592cd06b55a7f1eaecefcc629856bcf7acab6447007fd7eb780a1171b3"
+    },
+    "Данные/phys/variants/phys_variant_20.docx": {
+      "bytes": 839358,
+      "sha256": "e9d63fd7c1163a0057a7004672e77454b9055fd955d9a31ce0fe7f456f63d417"
+    },
+    "Данные/phys/variants/phys_variant_21.docx": {
+      "bytes": 924461,
+      "sha256": "c27e630643ceeee28132627cbc15fe19f53c7834b70b0f572412fab7c23fb3a6"
+    },
+    "Данные/phys/variants/phys_variant_22.docx": {
+      "bytes": 862321,
+      "sha256": "89b8a015d68ca1c1013624527f851168d42d230931eaa04bbcbbd62141bcaa6b"
+    },
+    "Данные/phys/variants/phys_variant_23.docx": {
+      "bytes": 964148,
+      "sha256": "eef6017fa1c550c2e4d1b9896c58f9b41b7db00a554b2fc060fe061d0b389062"
+    },
+    "Данные/phys/variants/phys_variant_24.docx": {
+      "bytes": 966709,
+      "sha256": "b2ae16972b8ff75e8dd7716fc05d04dfa04a4bcfffb14fa3af69867bd2f870a6"
+    },
+    "Данные/phys/variants/phys_variant_25.docx": {
+      "bytes": 1010479,
+      "sha256": "00dc0801b25334f3d37a99033b1cacf56b79076edffff8e25a469f8bd0acfbda"
+    },
+    "Данные/phys/variants/phys_variant_26.docx": {
+      "bytes": 948265,
+      "sha256": "67382adb197e6529eeffd20076e4f3ce6a2b8763709b30b686384f6c87eda995"
+    },
+    "Данные/phys/variants/phys_variant_27.docx": {
+      "bytes": 867663,
+      "sha256": "0dc36dc8d8aa8b7ca07dca02f95244df67548ec5809816202f40bb76ed7ee70e"
+    },
+    "Данные/phys/variants/phys_variant_28.docx": {
+      "bytes": 1041626,
+      "sha256": "e3cf6c7431169af286bca6c17cb8d912440a787718b9d43078a7a5f6843fe76d"
+    },
+    "Данные/phys/variants/phys_variant_29.docx": {
+      "bytes": 1059098,
+      "sha256": "77c5e5bea36c07ef9bc5c12f4d8d48d91904419babebf19d27f7ebd1bb6e4004"
+    },
+    "Данные/phys/variants/phys_variant_30.docx": {
+      "bytes": 936100,
+      "sha256": "5018490d2eb0df0b5e66f8c103038efffd8b6a9edc84bff2073a7de19676b893"
+    },
+    "Данные/phys/variants/phys_variant_31.docx": {
+      "bytes": 1093325,
+      "sha256": "bd3867c925a8fb5292f91dc57aa9deb7e7734d4a8f15bcb032247753d99a25e7"
+    },
+    "Данные/phys/variants/phys_variant_32.docx": {
+      "bytes": 1020365,
+      "sha256": "bd202057549fb67c1506351131b5f0fd54b4f734dc78d9dc5c7699c4f2f8a4df"
+    },
+    "Данные/phys/variants/phys_variant_33.docx": {
+      "bytes": 1151845,
+      "sha256": "f41addb428d0080cbf8422dca3eeab1dd4ac04bd2ada85055433be76fa49738e"
+    },
+    "Данные/phys/variants/phys_variant_34.docx": {
+      "bytes": 1121882,
+      "sha256": "c04ad710cef26291f77c84e91d557d83e143190a67ac87d212f694543ae405f3"
+    },
+    "Данные/phys/variants/phys_variant_35.docx": {
+      "bytes": 821768,
+      "sha256": "f44d69fcf9ade23fca822f389ca695d41c0fb112e65621989dacc3fa389ab8bf"
+    },
+    "Данные/phys/variants/phys_variant_36.docx": {
+      "bytes": 900476,
+      "sha256": "fde1dce306ebcdacaa1a668f82a3eb4b063d4e5f73231378520a27dcd1142df6"
+    },
+    "Данные/phys/variants/phys_variant_37.docx": {
+      "bytes": 1019462,
+      "sha256": "3688aa13788082dca91b813709448e39b7b8bbc8282409af8413f0f6c814cb37"
+    },
+    "Данные/phys/variants/phys_variant_38.docx": {
+      "bytes": 947398,
+      "sha256": "ed7b864171051e5c162e4b0de3752156f222cc28821fa39ad7c5d00398208ac9"
+    },
+    "Данные/phys/variants/phys_variant_39.docx": {
+      "bytes": 1117928,
+      "sha256": "7c9fcde7b6af9ccf62273877c281c19450272b226828f6f79e2db9da4b684670"
+    },
+    "Данные/phys/variants/phys_variant_40.docx": {
+      "bytes": 1023086,
+      "sha256": "45ac23387e63e05a29c85b9ad3d7b3832ae82bd27fd9a0a6c620cbc5f24fc452"
+    },
+    "Данные/phys/variants/phys_variant_41.docx": {
+      "bytes": 1156329,
+      "sha256": "1d70c6208190f03cbada80eb56c5441e90d252fcfffab323a76738dcdcbbcf35"
+    },
+    "Данные/phys/variants/phys_variant_42.docx": {
+      "bytes": 968816,
+      "sha256": "70d665b5ce4d710c9ec13a725bdadc94eaadd78355569f577c25e68d1f351ae0"
+    },
+    "Данные/phys/variants/phys_variant_43.docx": {
+      "bytes": 1053911,
+      "sha256": "b3c84601ed952d84f9295fa6791616f55e4e84c78745e9ee6172d6b8b3d369ac"
+    },
+    "Данные/phys/variants/phys_variant_44.docx": {
+      "bytes": 936266,
+      "sha256": "087bc679677cc802d1a56242fc75bcb2ec937c5592cce09548b6a124b6dc2fb1"
+    },
+    "Данные/phys/variants/phys_variant_45.docx": {
+      "bytes": 1094235,
+      "sha256": "e175100b9a6c1353f8d15a1e6a067737408eeed0c487a0ff9a057290ce4503c8"
+    },
+    "Данные/phys/variants/phys_variant_46.docx": {
+      "bytes": 1263261,
+      "sha256": "ef1af2da247532751ac1d53db457f087eb8731e855ed144cacd65eae5f83478a"
+    },
+    "Данные/phys/variants/phys_variant_47.docx": {
+      "bytes": 1077325,
+      "sha256": "c3fec7a0520faf066a06de1c3ffc64fd0e2115949d0a39447f2914a255683974"
+    },
+    "Данные/phys/variants/phys_variant_48.docx": {
+      "bytes": 968937,
+      "sha256": "0ae931bfe0ae434d7b49040976f5181dcaa82996fdb4b1d50881cf8467507bb5"
+    },
+    "Данные/phys/variants/phys_variant_49.docx": {
+      "bytes": 931091,
+      "sha256": "4c2fcf2c16ce0e36fe42c2380fa45d13fbb79e850f18220356871b0e7e125815"
+    },
+    "Данные/phys/variants/phys_variant_50.docx": {
+      "bytes": 991741,
+      "sha256": "fa2d9ce6406c33adfa9bbcab35b75d228b80fda3fdfacce262bfea15d31b4286"
+    },
+    "Данные/phys/variants.json": {
+      "bytes": 68613,
+      "sha256": "96cf5e3e59000be1d49e4f3cd955418fd96e5765a8fdd568b986cf6c87d165ae"
+    },
+    "Данные/run_results.json": {
+      "bytes": 1236,
+      "sha256": "1f84f0a2e498f23dcc693e4dc6c42c90f857d0a29f2f3df259b69db06e1d2f61"
+    },
+    "Данные/variant_index.csv": {
+      "bytes": 24221,
+      "sha256": "ebe3ea3f43684f7620bb758823201e864d5c97c584052a8f5d853522c4229ee6"
+    },
+    "Данные/variant_index.schema.json": {
+      "bytes": 2401,
+      "sha256": "bab0ef394735b06180ce0e42b7aacef81f49d23c287df53fe591ba7480cdff38"
+    },
+    "Данные/Реестр вариантов КИМ ОГЭ.xlsx": {
+      "bytes": 18509,
+      "sha256": "27208b2a60a45023fe935dabe6a3fb2e22b21c1c5f80be18c9c37118bc583057"
+    },
+    "Документы/Блок А — Технический комплект.pdf": {
+      "bytes": 94011,
+      "sha256": "f1bcad8e657222f36913b845cd9e638334755d7b527cc53da52ca7226b435b0e"
+    },
+    "Документы/Блок Б — Инструкции по ролям.pdf": {
+      "bytes": 90369,
+      "sha256": "b239fe86156ed0750cf846cecea94f7e24b7bb0506fe9f36d70f70789e230a2b"
+    },
+    "Документы/Блок В — Отчёт и методика испытаний.pdf": {
+      "bytes": 92820,
+      "sha256": "059e0276f32a60806adb4741df2120a19ba2a5d7ec874f0074cd01ae85bbb6b0"
+    },
+    "Документы/Дашборд проекта — 04.12.2026.pdf": {
+      "bytes": 68882,
+      "sha256": "35413bfb65b0223dd9a94dc411f160185e3b11c8db2d87c57c5d8ff7713907c1"
+    },
+    "Документы/Защита прототипа.pptx": {
+      "bytes": 537672,
+      "sha256": "460cf38baf00fa420fbc9e8c88f78d9fb01b240472a8e72cd571253de6351c04"
+    },
+    "Документы/Комплект диаграмм.docx": {
+      "bytes": 294420,
+      "sha256": "d89db7851f4e8df29ccfb3e3beb343b800175a855f6bfe6b545ae28c977ceae0"
+    },
+    "Документы/Отчёт об испытаниях от 01.12.2026.docx": {
+      "bytes": 10819,
+      "sha256": "73fd40b1fa00a50a8596c86b7d67e4714e9e903ca45a40568ab8f6a3aafbbc79"
+    },
+    "Документы/Презентация ТЗ.pptx": {
+      "bytes": 1116189,
+      "sha256": "4732906e7b827cb01d76e4c05aaed96b9102d3678a4b796318bfe4ed3ed5ddef"
+    },
+    "Документы/ТС ОГЭ.КИМ.ТЗ.001 — Техническое задание.docx": {
+      "bytes": 73935,
+      "sha256": "45262b5eb9d24962728fc2502daff4913fc284eb8dd2539c509236488e23a4b9"
+    },
+    "Документы/Экраны приложения/Окно генерации.png": {
+      "bytes": 22267,
+      "sha256": "c40ba4d76a9c37c600a393ee1052c6ad66eecf3124a8579f914411c2b169c004"
+    },
+    "Документы/Экраны приложения/Редактор банка.png": {
+      "bytes": 34126,
+      "sha256": "9cc03238d0ccc2869bdb3cbc9792dc3c6d92b922cd2850418e133da60e9abdfd"
+    }
+  }
+}
