@@ -27,7 +27,8 @@
 ```bash
 python -m venv venv
 venv\Scripts\activate
-Установка зависимостей:
+
+**Установка зависимостей:**
 
 bash
 pip install -r requirements.txt
