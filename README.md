@@ -15,10 +15,8 @@ KIM Team, отдел «Разработка КИМ 2.1». Учебный про�
 - [+] Планы готовы
 - [+] Банк заданий готов
 
-Комплект подготовлен по настольному приложению из папки [druzhba_project](https://github.com/alkksandradodonova681-png/oge-kim-project/tree/3838f37/druzhba_project). В оглавлении использована структура материалов команды ЕГЭ из [ведомости](https://docs.google.com/spreadsheets/d/1bJd_8rnwcH1mJgM4Nxs6ouTHCnvImh4o0DtB4PxjIt4/edit#gid=0&range=C6:Q9).
+Комплект подготовлен по настольному приложению, представленному  совокупностью файлов в папке [druzhba_project](https://github.com/alkksandradodonova681-png/oge-kim-project/tree/3838f37/druzhba_project) или приложением с расширением .exe в папке App, лежащей на Google-диске по ссылке https://drive.google.com/drive/folders/1J0yBmMKOxuDGZ5I_ysf3BPL2SG0L6wRP?usp=sharing (!!!Приоритетно использование именно этого варианта!!!). В оглавлении использована структура материалов команды ЕГЭ из [ведомости](https://docs.google.com/spreadsheets/d/1bJd_8rnwcH1mJgM4Nxs6ouTHCnvImh4o0DtB4PxjIt4/edit#gid=0&range=C6:Q9).
 ## Запуск приложения
-
-Приложение лежит на Google-диске по ссылке https://drive.google.com/drive/folders/1J0yBmMKOxuDGZ5I_ysf3BPL2SG0L6wRP?usp=sharing
 Требуется скачать всю папку App и запустить файл OGE_Generator.exe
 После запуска:
 Выберите предмет, число вариантов и сумму сложностей, затем запустите генерацию кнопкой "Создать". Результат сохранится в `Variants/`. Папка создаётся при работе приложения.
